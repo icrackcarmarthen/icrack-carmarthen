@@ -5,4 +5,3 @@ Files for the iCrack Carmarthen website (https://icrackcarmarthen.co.uk), a phon
 ## What's here
 
 - `chrome-extension/`: the customer Chrome extension (call the shop, get a quote, directions, services, opening hours). See its README for how to load it and publish it to the Chrome Web Store.
-- `seo/`: SEO working texts (page titles and descriptions, outreach pitches, blog call-to-action box).
