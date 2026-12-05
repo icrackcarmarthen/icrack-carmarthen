@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "iCrack Carmarthen – Phone & Device Repair",
+  "short_name": "iCrack",
+  "version": "1.0.0",
+  "description": "One click to call, get a quote or find iCrack Carmarthen: phone, iPhone, Samsung, MacBook, laptop and console repair.",
+  "homepage_url": "https://icrackcarmarthen.co.uk/",
+  "action": {
+    "default_title": "iCrack Carmarthen – Repairs",
+    "default_popup": "popup.html",
+    "default_icon": { "16": "icons/icon16.png", "32": "icons/icon32.png", "48": "icons/icon48.png", "128": "icons/icon128.png" }
+  },
+  "icons": { "16": "icons/icon16.png", "32": "icons/icon32.png", "48": "icons/icon48.png", "128": "icons/icon128.png" }
+}
